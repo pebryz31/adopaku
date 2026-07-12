@@ -166,6 +166,6 @@ Tambahkan baris berikut **di dalam tag `<manifest>`**, sebelum tag `<application
 
 ## 👤 Identitas Mahasiswa
 
-- Nama: _(isi)_
-- NIM: _(isi)_
+- Nama: Pebry Zauhary
+- NIM: 24120500012
 - Mata Kuliah: Mobile Computing — UAS
